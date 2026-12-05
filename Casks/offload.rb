@@ -1,6 +1,6 @@
 cask "offload" do
-  version "2.2.0"
-  sha256 "59cacfb941d7f7ef08f9870fd70d9235e1c4319ccf5c11fd767539efad57770b"
+  version "2.2.1"
+  sha256 "655d8b42c024b722c7db6eec12039deb0b2891395ff680aff77ef515240a697f"
 
   url "https://github.com/AqibJavedZeepalm/mac-apps/releases/download/offload-#{version}/Offload-#{version}.zip"
   name "Offload"
