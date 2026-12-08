@@ -1,6 +1,6 @@
 cask "displayshift" do
-  version "1.7.20"
-  sha256 "bf910106be76d093bceb5b2437de73a692a9e2c25fad78eb61a94ab7d11471c5"
+  version "1.7.21"
+  sha256 "9931b42f4ee0d1897a4ef4195deffdaf5f188f859b702c30ed2b00e77587a16d"
 
   url "https://github.com/AqibJavedZeepalm/mac-apps/releases/download/displayshift-#{version}/DisplayShift-#{version}.zip"
   name "DisplayShift"
