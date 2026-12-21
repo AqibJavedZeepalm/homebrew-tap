@@ -1,6 +1,6 @@
 cask "scrollwise" do
-  version "2.0.4"
-  sha256 "3883c0d72720356f50ee625ed5b76b28f344c7f486bca35ea34268b8afd50b70"
+  version "2.0.5"
+  sha256 "289e40b50f878bcd6f466877ac3468d6dc2e81465149919ab3e12697c2b67dac"
 
   url "https://github.com/AqibJavedZeepalm/mac-apps/releases/download/scrollwise-#{version}/Scrollwise-#{version}.zip"
   name "Scrollwise"
