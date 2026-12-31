@@ -1,6 +1,6 @@
 cask "notchet" do
-  version "1.0.40"
-  sha256 "cfa682434136df96933bf9db2134bbf22409064586ae9ca24f4285728c2c68e9"
+  version "1.0.41"
+  sha256 "0965bdfe5c2ae2f6e0f31f8e8ed7a7fa5803611166702f423f0d4a5ff040a020"
 
   url "https://github.com/AqibJavedZeepalm/mac-apps/releases/download/notchet-#{version}/Notchet-#{version}.zip"
   name "Notchet"
